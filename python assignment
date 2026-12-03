@@ -1,0 +1,12 @@
+x=int(input("enter the number:"))
+y=int(input("enter the second number:"))
+
+
+x=10
+y=2
+
+print(x-y)
+print(x+y)
+print(x/y)
+print(x*y)
+print(x%y)
